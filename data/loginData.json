@@ -1,0 +1,33 @@
+{
+    "invalidCases" :
+    [
+    {  
+        "testName": "wrong email",
+        "username" : "WrongEmail@gmail.com",
+        "password" : "jha@17674",
+        "expectedError" : "Invalid email or password"
+    },
+
+    {    
+         "testName": "wrong password",
+         "username" : "jhaprince788@gmail.com",
+         "password" : "WrongPassword",
+         "expectedError" : "Invalid email or password"
+    },
+
+    {    
+         "testName": "Empty email",
+         "username" : "",
+         "password" : "jha@17674",
+         "expectedError" : "Invalid email address"
+    },
+
+    {     
+         "testName": "Empty Password",
+         "username" : "jhaprince788@gmail.com",
+         "password" : "",
+         "expectedError" : "Password must be at least 8 characters"
+    }
+
+    ]
+}
